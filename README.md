@@ -35,7 +35,7 @@ Simply provide **3 real examples** of a person's signature, then snap a photo, u
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="assets/Visual%20match%20of%203%20signitures.jpg" alt="3-Reference Consistency Check" width="260" />
+      <img src="assets/Visual%20match%20of%203%20signatures.jpg" alt="3-Reference Consistency Check" width="260" />
       <br />
       <strong>1. Reference Check</strong><br />
       <sub>Checks that all 3 saved reference signatures actually match each other (<code>83%–90% KEEP</code>).</sub>
@@ -71,8 +71,8 @@ Download the pre-built Android app (`sigverifier-0.1-arm64-v8a_armeabi-v7a-debug
 
 #### Desktop App (Windows / Linux / macOS)
 ```bash
-git clone <repository-url>
-cd "Hand Signiture detection"
+git clone https://github.com/Omar-astro/handwritten-signature-verification.git
+cd handwritten-signature-verification
 pip install -r requirements.txt
 python app/main.py
 ```
@@ -140,7 +140,7 @@ Raw datasets (~4.3 GB) are excluded from Git via `.gitignore`. To reproduce trai
 ### Project Structure
 
 ```text
-Hand Signiture detection/
+handwritten-signature-verification/
 ├── app/
 │   ├── main.py                         # Kivy / Buildozer application entry point
 │   ├── MobileApp.py                    # Cross-platform UI & TFLite verification engine
